@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Сложно сосредоточиться</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
+    <script src="./scripts/script.js"></script>
+  </head>
+  <body class="page">
+    <header class="header decorated-zone">
+      <nav class="header__theme-menu">
+        <ul class="header__theme-menu-list">
+          <li class="header__theme-menu-item">
+            <button
+              class="header__theme-menu-button header__theme-menu-button_type_light"
+            >
+              День
+            </button>
+          </li>
+          <li class="header__theme-menu-item">
+            <button
+              class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto"
+              disabled
+            >
+              Авто
+            </button>
+          </li>
+          <li class="header__theme-menu-item">
+            <button
+              class="header__theme-menu-button header__theme-menu-button_type_dark"
+            >
+              Неон
+            </button>
+          </li>
+        </ul>
+      </nav>
+      <span class="header__record" aria-hidden="true">REC</span>
+      <h1 class="title header__title">Сложно сосредоточиться</h1>
+      <p class="title-decor header__subtitle">Когда вокруг слишком много всего</p>
+    </header>
+    <main>
+      <section class="section why">
+        <h2 class="section__title">Почему сложно сосредоточиться</h2>
+        <div class="cards cards_two">
+          <article class="card"><h3 class="title-decor card__title">Многозадачность</h3><p>Вы пытаетесь делать несколько дел одновременно и быстро теряете фокус.</p></article>
+          <article class="card"><h3 class="title-decor card__title">Слишком много информации</h3><p>Поток уведомлений и задач не оставляет пространства для спокойной работы.</p></article>
+          <article class="card"><h3 class="title-decor card__title">Всё срочно</h3><p>Когда каждая задача кажется важной, трудно выбрать одну и довести её до конца.</p></article>
+        </div>
+      </section>
+      <section class="section what"><h2 class="section__title">Что помогает сосредоточиться</h2><article class="card"><h3 class="title-decor card__title">Начните с малого</h3><p>Выберите одну задачу, уберите отвлекающие факторы и поставьте таймер на 25 минут.</p><a href="#gallery">К технике</a></article></section>
+      <section class="section tips"><h2 class="section__title">Как концентрироваться лучше</h2><div class="cards cards_three"><article class="card"><h3 class="card__title">Планируйте</h3><p>Запишите три главные задачи на день.</p></article><article class="card"><h3 class="card__title">Отключайте</h3><p>Уберите уведомления и лишние вкладки.</p></article><article class="card"><h3 class="card__title">Отдыхайте</h3><p>Короткие паузы помогают сохранять внимание.</p></article></div></section>
+      <section class="section gallery" id="gallery"><h2 class="section__title">Небольшая галерея</h2><div class="gallery__grid"><img src="./images/street.png" alt="Городская улица" loading="lazy"><img src="./images/ice-cream.png" alt="Мороженое" loading="lazy"><img src="./images/sunset.png" alt="Закат" loading="lazy"><img src="./images/books.png" alt="Книги" loading="lazy"><img src="./images/tape.png" alt="Кассета" loading="lazy"></div></section>
+    </main>
+    <footer class="footer decorated-zone"><h2 class="title footer__title">Сложно сосредоточиться</h2></footer>
+  </body>
+</html>

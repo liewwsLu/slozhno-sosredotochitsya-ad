@@ -1,0 +1,18 @@
+/* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
+
+.page {
+  /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+}
+html { scroll-behavior:smooth; }
+body { background:var(--bg-color); color:var(--text-color); font-family:var(--font); line-height:1.3; }
+.page { background-image:url('../images/cover-image-dark.png'); background-position:center; background-size:cover; background-attachment:fixed; }
+.header,.footer { min-height:668px; height:100vh; max-width:var(--content-width); margin:auto; padding:24px; position:relative; display:grid; align-content:space-between; }
+.header__theme-menu { justify-self:end; align-self:start; }.header__theme-menu-list { display:flex; gap:12px; }.header__theme-menu-button { background:none; border:1px solid transparent; color:inherit; padding:4px 8px; cursor:pointer; text-transform:lowercase; }.header__theme-menu-button:hover { border-bottom-color:currentColor; }.header__theme-menu-button:focus-visible { outline:1px solid currentColor; }.header__theme-menu-button_active { border-color:currentColor; pointer-events:none; }
+.header__record { position:absolute; right:24px; top:120px; color:var(--accent-color); }.header__record::after { content:''; display:inline-block; width:8px; height:8px; margin-left:5px; border-radius:50%; background:currentColor; }
+.title { font-weight:bold; font-size:clamp(7.25rem,7.0115rem + 1.0178vw,9.8125rem); line-height:.8; color:var(--accent-color); text-shadow:4px 4px 0 var(--accent-color); }.header__title { align-self:center; margin-left:-.05em; }.header__subtitle { justify-self:end; max-width:520px; }
+.title-decor { background:var(--accent-color); color:var(--bg-color); display:inline; box-shadow:8px 0 var(--accent-color),-8px 0 var(--accent-color); }
+main { max-width:var(--content-width); margin:auto; padding:0 24px; }.section { padding-block:var(--section-gap); display:grid; grid-template-columns:1fr 2fr; gap:24px; }.section__title { font-size:clamp(1rem,0.7rem + 1.2vw,1.5rem); color:var(--accent-color); }.cards { display:grid; gap:24px; }.cards_two { grid-template-columns:repeat(2,1fr); }.cards_three { grid-template-columns:repeat(3,1fr); }.card { font-size:1rem; }.card__title { font-size:1rem; margin-bottom:16px; }.card p { margin-bottom:16px; }.card a { color:inherit; text-shadow:2px 2px var(--accent-color); }.card a:hover { text-decoration:none; border-bottom:1px solid currentColor; }.card a:focus-visible { outline:1px solid currentColor; }
+.gallery { display:block; }.gallery__grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:24px; }.gallery img { width:100%; aspect-ratio:1; object-fit:cover; }.footer { align-items:center; justify-items:center; }.footer__title { font-size:clamp(4rem,10vw,9rem); text-align:center; }
+.decorated-zone::before,.decorated-zone::after { content:''; position:absolute; width:25px; height:25px; border-color:var(--accent-color); border-style:solid; }.decorated-zone::before { top:24px; right:24px; border-width:1px 1px 0 0; }.decorated-zone::after { bottom:24px; left:24px; border-width:0 0 1px 1px; }
+@media (max-width:768px) { :root { --section-gap:60px; } .header,.footer { min-height:668px; padding:24px 10px; }.header__title { font-size:clamp(7.25rem,7.0115rem + 1.0178vw,7.5rem); }.header__subtitle { justify-self:stretch; }.section { grid-template-columns:1fr; }.cards_two,.cards_three { grid-template-columns:1fr; } main { padding:0 10px; }.gallery__grid { grid-template-columns:repeat(2,1fr); } }
+@media (min-width:1024px) { .section { padding-block:120px; } }

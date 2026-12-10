@@ -1,0 +1,6 @@
+/*
+  Переменные для вашего проекта
+  и их переопределение под различные устройства
+*/
+:root { --accent-color:#ff0070; --text-color:#f1f1f1; --bg-color:#000; --section-gap:80px; --content-width:1200px; --font:'IBM Plex mono', monospace; }
+@media (prefers-color-scheme: light) { :root { --accent-color:#ff8dcb; --text-color:#353430; --bg-color:#fff1f7; } }
